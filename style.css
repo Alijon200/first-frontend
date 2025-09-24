@@ -1,0 +1,50 @@
+    .sarlavha{
+        text-align: center;
+        color: red;
+
+    }
+
+    body{
+        padding: 20px;
+        background-color: antiquewhite;
+    }
+
+
+  
+.section-container {
+    background-color: #ffecb3;
+    border: 2px solid #ffa000;
+    width: auto;
+    height: auto;
+   padding: 15px;
+   font-size: 17px;
+   font-family: "Alan Sans", sans-serif;
+   
+}
+h2 {
+    font-family: "Alan Sans", sans-serif;
+    color: #ff6f00;
+}
+li  {
+    font-family: "Alan Sans", sans-serif;
+    font-size: 18px ;
+    
+}
+.section-footer {
+    font-family: "Alan Sans", sans-serif;
+    background: #e8f5e8;
+    border-left: 4px solid #4caf50;
+    padding: 15px;
+}
+h3 {
+    font-family: "Alan Sans", sans-serif;
+    text-align: center;
+    
+}
+p {
+    font-family: "Alan Sans", sans-serif;
+    font-size: 15px;
+}
+
+
+ 
